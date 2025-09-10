@@ -1,85 +1,77 @@
+# Interactive Quiz App
 
-# 🎮 Tic Tac Toe - React App
-
-A simple and fun **Tic Tac Toe game** built with **React**, **Vite**, and **Tailwind CSS**.  
-Players take turns as **X** and **O**, and the game automatically checks for a winner or a draw.  
+An interactive quiz application built with **React** and **Tailwind CSS**. Users can answer multiple-choice questions, track their score, and view explanations for each answer after completing the quiz.
 
 ---
 
 ## 🚀 Features
-- 🎲 Two-player turn-based gameplay  
-- 🏆 Automatic winner detection  
-- 🤝 Detects draw situations  
-- 🎨 Modern UI with Tailwind CSS (gradient background, hover effects, animations)  
-- 🔄 Reset button to restart the game anytime  
+- Multiple-choice questions with instant feedback ✅
+- Countdown timer for each question ⏱
+- Dynamic progress bar 📊
+- Score tracking & result summary 🎯
+- Review section with correct answers & explanations 📖
+- Responsive design using Tailwind CSS 📱💻
 
 ---
 
 ## 📂 Project Structure
 ```
-
-TicTacToe-React-App/
-├── public/                # Static assets
-├── src/
-│   ├── assets/            # Images, icons (if any)
-│   ├── Components/
-│   │   └── TicTacToe.jsx  # Main game component
-│   ├── App.jsx            # Root component
-│   ├── App.css            # Component-specific styles
-│   ├── index.css          # Global styles (Tailwind setup)
-│   ├── main.jsx           # Entry point (React + Vite)
-├── index.html             # HTML template
-├── package.json           # Project dependencies
-├── vite.config.js         # Vite configuration
-├── .gitignore             # Ignored files
-└── README.md              # Documentation
-
-````
+Interactive-Quiz/
+│-- src/
+│   ├── App.jsx   # Main quiz component
+│   ├── index.js  # Entry point
+│-- package.json
+│-- tailwind.config.js
+│-- postcss.config.js
+│-- README.md
+```
 
 ---
 
-## ⚡ Installation & Setup
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Pratikrathore49/TicTacToe-React-App.git
-   cd TicTacToe-React-App
-````
+## 🛠️ Installation
 
-2. Install dependencies:
+Clone the repository:
+```bash
+git clone https://github.com/Pratikrathore49/Interactive-Quiz.git
+cd Interactive-Quiz
+```
 
-   ```bash
-   npm install
-   ```
+Install dependencies:
+```bash
+npm install
+```
 
-3. Start development server:
+Run the development server:
+```bash
+npm start
+```
 
-   ```bash
-   npm run dev
-   ```
-
-4. Open your browser and navigate to:
-
-   ```
-   http://localhost:5173
-   ```
+Build for production:
+```bash
+npm run build
+```
 
 ---
 
-## 🛠️ Built With
+## 🎮 Usage
+- Start the quiz → select your answers.
+- Each question has a timer (default 25 seconds).
+- Score updates after each correct answer.
+- At the end, view your result summary and explanations.
+- Restart the quiz anytime.
 
-* [React](https://react.dev/) ⚛️
-* [Vite](https://vitejs.dev/) ⚡
-* [Tailwind CSS](https://tailwindcss.com/) 🎨
 
-
-
-
-## 👨‍💻 Author
-
-**Pratik Rathore**
-📧 Email: [jipratik49@gmail.com](mailto:jipratik49@gmail.com)
-📱 Contact: +91 7692882971
-🔗 GitHub: [Pratikrathore49](https://github.com/Pratikrathore49)
+## 🧰 Technologies Used
+- **React** (Frontend framework)
+- **Tailwind CSS** (Styling)
+- **JavaScript (ES6+)**
 
 ---
+
+## 👤 Author
+**Pratik Rathore**  
+GitHub: [Pratikrathore49](https://github.com/Pratikrathore49)  
+
+---
+
 
